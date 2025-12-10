@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+    <meta charset="UTF-8">
+    <title>Smoki</title>
+    <link rel="stylesheet" href="styl.css">
+</head>
+<body>
+    <style>
+    body {
+    font-family: sans-serif;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+}
+header, footer {
+    background-color: #333;
+    color: white;
+    padding: 1rem;
+    text-align: center;
+}
+main {
+    flex: 1;
+    padding: 1rem;
+}
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 1rem;
+}
+
+th, td {
+    border: 1px solid #ccc;
+    padding: 8px;
+    text-align: left;
+}
+
+th {
+    background-color: #f4f4f4;
+}
+</style>
+    <header>
+        <h2>Poznaj smoki!</h2>
+    </header>
+    <main>
+        <section id="sekcja1">
+            <h3>Baza Smoków</h3>>
+            <form action="smoki.php" method="POST">
+                <label for="smok_nazwa">Wybierz smoka:</label>
+                <select name="smok_nazwa" id="smok_nazwa">
+                    <option value="Smok_A">Smok A</option>
+                    <option value="Smok_B">Smok B</option>
+                </select>
+                <input type="submit" value="Szukaj">
+            </form>
+            <table>
+                    <tr>
+                        <th>Nazwa</th>
+                        <th>Dlugosc</th>
+                        <th>Szerokosc</th>
+                    </tr>
+            </table>
+        </section>
+        <section id="sekcja2" style="display: none;">
+            <h3>Opisy smoków</h3>
+        <section id="sekcja3" style="display: none;">
+            <h3>Galeria</h3>
+            <img src="smok1.jpg" alt="Smok czerwony">
+            <img src="smok2.jpg" alt="Smok wielki">
+            <img src="smok3.jpg" alt="Skrzydlaty łaciaty">
+        </section>
+    </main>
+</body>
+</html>
